@@ -1,0 +1,17 @@
+/* Layout simplificado para a mesa caber em pé sem reduzir a área de jogo. */
+#gameCanvas{image-rendering:pixelated;image-rendering:crisp-edges}
+@media (max-width:700px) and (orientation:portrait){
+  .screen{height:calc(100% - 40px);padding:4px}
+  .game-layout{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%;min-height:0;gap:5px}
+  .table-stage{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(190px,1fr) auto;height:100%;min-height:0;gap:5px}
+  .table-wrap{width:100%;height:100%;min-height:0;aspect-ratio:1.75/1}
+  #gameCanvas{width:100%;height:100%;min-height:0;aspect-ratio:auto}
+  .controls{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;align-items:center;gap:4px 9px;height:auto;min-height:0;padding:5px 8px;overflow:hidden}
+  .control-head{grid-column:1;grid-row:1;gap:4px}.control-label{font-size:.58rem}#powerValue{font-size:.85rem}.drag-state{min-height:24px;padding:3px 6px;min-width:55px;font-size:.5rem}
+  .power-meter{grid-column:2;grid-row:1/3;width:105px;height:11px;min-height:0;align-self:center}.power-fill{height:100%;width:0}
+  .gesture-card{grid-column:1;grid-row:2;padding:3px 6px;gap:5px}.gesture-icon{display:none}.gesture-card strong{font-size:.66rem}.gesture-card small{font-size:.56rem;line-height:1.2}
+  .control-hints{display:none}.mini-actions{grid-column:1/3;grid-row:3;display:flex;gap:5px;margin:0}.mini-actions button{flex:1;min-height:27px;padding:3px}
+}
+@media (max-width:700px) and (orientation:landscape){
+  .table-stage{grid-template-columns:minmax(0,1fr) 100px;gap:4px}.table-wrap{min-height:0}.controls{padding:5px;gap:5px}.control-hints{font-size:.56rem;line-height:1.2}.gesture-card{padding:4px}.gesture-card small{font-size:.58rem}
+}

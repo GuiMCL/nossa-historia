@@ -1,0 +1,10 @@
+services:
+  nossa-historia:
+    build: .
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      PORT: 4342
+    ports:
+      - "4342:4342"
+    restart: unless-stopped

@@ -1,0 +1,2 @@
+.ending-modal{width:min(100%,680px);max-height:94svh;overflow-y:auto}.love-message{white-space:pre-line;text-align:left!important;font-size:20px!important;line-height:1.38!important;max-width:none!important;margin:0 0 14px!important;padding:13px 15px;background:#fff6e7;border:3px solid #493b58;box-shadow:inset 0 0 0 2px #edbfd0}.ending-modal .album-wrap{text-align:left}
+@media(max-width:600px){.ending-modal{padding:27px 16px}.love-message{font-size:18px!important;line-height:1.25!important;padding:10px}.ending-modal .modal-kicker{font-size:6px}}
