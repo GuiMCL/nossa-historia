@@ -1,0 +1,34 @@
+/* Embedded game: fit the whole table and HUD to the iframe viewport. */
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#f6c8d7!important}
+body.game-active{position:relative;width:100%;height:100%;overflow:hidden;background:#f6c8d7!important}
+body.game-active .app-shell{position:absolute;inset:0;width:100%;height:100%;min-height:0;overflow:hidden;background:#f6c8d7!important}
+body.game-active .topbar{display:none!important}
+body.game-active main{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;padding:0;overflow:hidden;background:#f6c8d7!important}
+body.game-active #gameScreen{position:absolute;inset:0;width:100%;height:100%;min-height:0;padding:8px;overflow:hidden;background:#f6c8d7!important}
+body.game-active .game-layout{position:absolute;inset:8px;display:grid;width:auto;height:auto;min-height:0;margin:0;grid-template-rows:auto minmax(0,1fr);gap:6px}
+body.game-active .hud{min-height:48px}
+body.game-active .table-stage{display:grid;width:100%;height:100%;min-height:0;grid-template-columns:minmax(0,1fr) 150px;grid-template-rows:minmax(0,1fr);gap:8px;overflow:hidden}
+body.game-active .table-wrap{position:relative;width:100%;height:100%;min-width:0;min-height:0;overflow:hidden;aspect-ratio:auto;background:#f6dbe4!important;box-shadow:inset 0 0 0 4px #efd0db,3px 3px #ac819b}
+body.game-active .table-wrap:after{border-color:#e3a9bf}
+body.game-active #gameCanvas{position:absolute;inset:0;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:100%!important;max-height:100%!important;aspect-ratio:auto!important}
+body.game-active .controls{width:100%;height:100%;min-width:0;min-height:0;padding:8px;gap:8px;overflow:hidden}
+body.game-active .control-hints,body.game-active .gesture-card{display:none!important}
+body.game-active .power-meter{height:min(24vh,170px);min-height:70px}
+@media(max-width:700px) and (orientation:portrait){
+ body.game-active #gameScreen{padding:5px}
+ body.game-active .game-layout{inset:5px;grid-template-rows:auto minmax(0,1fr);gap:5px}
+ body.game-active .hud{min-height:40px}
+ body.game-active .table-stage{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;gap:5px}
+ body.game-active .table-wrap{min-height:0;height:100%}
+ body.game-active .controls{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;height:auto;max-height:92px;min-height:70px;padding:5px 8px;gap:4px 8px}
+ body.game-active .control-head{grid-column:1;grid-row:1;min-width:0}
+ body.game-active .power-meter{grid-column:2;grid-row:1/3;width:100px;height:10px;min-height:10px;align-self:center}
+ body.game-active .power-fill{width:0;height:100%}
+ body.game-active .mini-actions{grid-column:1/3;grid-row:2;display:flex;gap:5px;margin:0}
+ body.game-active .mini-actions button{flex:1;min-height:24px;padding:2px 5px}
+}
+@media(max-width:700px) and (orientation:landscape){
+ body.game-active .table-stage{grid-template-columns:minmax(0,1fr) 108px;gap:5px}
+ body.game-active .controls{padding:5px;gap:5px}
+ body.game-active .power-meter{height:min(34vh,110px);min-height:55px}
+}
