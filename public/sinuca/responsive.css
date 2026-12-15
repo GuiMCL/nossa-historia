@@ -1,7 +1,8 @@
 /* Layout simplificado para a mesa caber em pé sem reduzir a área de jogo. */
 #gameCanvas{image-rendering:pixelated;image-rendering:crisp-edges}
+html,body,.app-shell{height:100%;min-height:0}body.game-active{height:100%;overflow:hidden}.topbar{flex:0 0 40px}body.game-active main{height:calc(100% - 40px);min-height:0;flex:1}body.game-active #gameScreen{height:100%;min-height:0;overflow:hidden}.screen#gameScreen{height:100%;min-height:0;flex:1}.game-layout{display:grid;height:100%;min-height:0;grid-template-rows:auto minmax(0,1fr)}.table-stage{height:100%;min-height:0;overflow:hidden}.table-wrap{height:100%;min-height:0;overflow:hidden;aspect-ratio:unset}#gameCanvas{display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-height:100%!important;aspect-ratio:unset!important}
 @media (max-width:700px) and (orientation:portrait){
-  .screen{height:calc(100% - 40px);padding:4px}
+  .screen{height:100%;padding:4px}
   .game-layout{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%;min-height:0;gap:5px}
   .table-stage{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(190px,1fr) auto;height:100%;min-height:0;gap:5px}
   .table-wrap{width:100%;height:100%;min-height:0;aspect-ratio:1.75/1}
